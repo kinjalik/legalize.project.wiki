@@ -1,4 +1,6 @@
 # Sniffing Guide
+**Общий дисклеймер:** все делается по данной [инструкции](https://www.zigbee2mqtt.io/how_tos/how_to_sniff_zigbee_traffic.html), **ШАГ ЗА ШАГОМ**, для каждой ОС. Ниже приведена инструкция для Windows, соответствующие файлы сохранены в ветке `resurces`.
+
 ## Подготовка системы
 ### Windows
 1. Установить **прошивальщик** из файла `SmartRF Flash Programmer.exe`
